@@ -1,0 +1,49 @@
+<html>
+<head>
+<body background="pink"
+<title>Practical-5></title>
+</head>
+<body>
+<h1 align="center">My Resume</h1>
+<h2>Netra Shirbhate</h2>
+<h2>Email:netrashirbhate123@gmail.com
+
+<img src="C:\Users\Students\Desktop\WhatsAppimage.jpeg",width="300px" height="300px" align="right">
+<br>
+<hr>
+<h2>Personal Details</h2>
+<ul>
+<li>Name:Netra Shirbhate</li>
+<li>DOB:13-01-2007
+<li>Contact:7875802574</li>
+<li>Nationality:Indian</li>
+</ul>
+
+<hr>
+<h2>Education</h2>
+<table border="1"
+<tr>
+<th>10th</th>
+<th>Shivaji higher secondary school</th>
+<th>2023</th>
+<th>90.20%</td>
+</tr>  
+<tr>
+<td>12th</td>
+<td>R.R Lahoti college</td>
+<td>2025</td>
+<td>77%</td>
+</tr>
+</table>
+
+<hr>
+<h2>Technical Skills</h2>
+<ul>
+<li>HTML</li>
+<li>C Programming</li>
+<li>Web design</li>
+
+<tr>
+<table>.
+</body>
+<html>
